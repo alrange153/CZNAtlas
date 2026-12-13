@@ -1,0 +1,25 @@
+# Build output and private data
+/bin/
+/obj/
+/local-data/
+*.exe
+*.dll
+*.pdb
+*.pack
+*.bak
+*.tmp
+*.zip
+*.log
+*.user
+*.suo
+.vs/
+.idea/
+.env*
+*.json
+!sample/catalog.json
+!sample/gear.json
+*.png
+*.webp
+*.jpg
+*.ico
+
