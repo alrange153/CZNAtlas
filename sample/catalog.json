@@ -1,0 +1,1096 @@
+{
+  "heroes": [
+    {
+      "id": "hero1",
+      "n": "白帆",
+      "en": "hero1",
+      "alias": "",
+      "job": "demo",
+      "element": "BLUE",
+      "main": [
+        "hero1-card0",
+        "hero1-card1",
+        "hero1-card2",
+        "hero1-card3",
+        "hero1-card4",
+        "hero1-card5",
+        "hero1-card6",
+        "hero1-card7"
+      ]
+    },
+    {
+      "id": "hero2",
+      "n": "远灯",
+      "en": "hero2",
+      "alias": "",
+      "job": "demo",
+      "element": "RED",
+      "main": [
+        "hero2-card0",
+        "hero2-card1",
+        "hero2-card2",
+        "hero2-card3",
+        "hero2-card4",
+        "hero2-card5",
+        "hero2-card6",
+        "hero2-card7"
+      ]
+    },
+    {
+      "id": "hero3",
+      "n": "石桥",
+      "en": "hero3",
+      "alias": "",
+      "job": "demo",
+      "element": "GREEN",
+      "main": [
+        "hero3-card0",
+        "hero3-card1",
+        "hero3-card2",
+        "hero3-card3",
+        "hero3-card4",
+        "hero3-card5",
+        "hero3-card6",
+        "hero3-card7"
+      ]
+    },
+    {
+      "id": "hero4",
+      "n": "晴空",
+      "en": "hero4",
+      "alias": "",
+      "job": "demo",
+      "element": "PURPLE",
+      "main": [
+        "hero4-card0",
+        "hero4-card1",
+        "hero4-card2",
+        "hero4-card3",
+        "hero4-card4",
+        "hero4-card5",
+        "hero4-card6",
+        "hero4-card7"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "hero1-card0",
+      "name": "白帆 · 出发",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 0,
+      "forms": [
+        {
+          "id": "hero1-card0",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 1 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card1",
+      "name": "白帆 · 启程",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 1,
+      "forms": [
+        {
+          "id": "hero1-card1",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 2 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card2",
+      "name": "白帆 · 停靠",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 2,
+      "forms": [
+        {
+          "id": "hero1-card2",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 3 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card3",
+      "name": "白帆 · 归来",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 3,
+      "forms": [
+        {
+          "id": "hero1-card3",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 4 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card4",
+      "name": "白帆 · 领航",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 4,
+      "forms": [
+        {
+          "id": "hero1-card4",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 5 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero1-card4-v1",
+          "tag": "灵光 1",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero1-card4-v2",
+          "tag": "灵光 2",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero1-card4-v3",
+          "tag": "灵光 3",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero1-card4-v4",
+          "tag": "灵光 4",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 9 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero1-card4-v5",
+          "tag": "灵光 5",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 10 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card5",
+      "name": "白帆 · 晨光",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 5,
+      "forms": [
+        {
+          "id": "hero1-card5",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card6",
+      "name": "白帆 · 微风",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 6,
+      "forms": [
+        {
+          "id": "hero1-card6",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero1-card7",
+      "name": "白帆 · 晚霞",
+      "who": "hero1",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 7,
+      "forms": [
+        {
+          "id": "hero1-card7",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card0",
+      "name": "远灯 · 出发",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 0,
+      "forms": [
+        {
+          "id": "hero2-card0",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 1 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card1",
+      "name": "远灯 · 启程",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 1,
+      "forms": [
+        {
+          "id": "hero2-card1",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 2 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card2",
+      "name": "远灯 · 停靠",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 2,
+      "forms": [
+        {
+          "id": "hero2-card2",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 3 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card3",
+      "name": "远灯 · 归来",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 3,
+      "forms": [
+        {
+          "id": "hero2-card3",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 4 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card4",
+      "name": "远灯 · 领航",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 4,
+      "forms": [
+        {
+          "id": "hero2-card4",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 5 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero2-card4-v1",
+          "tag": "灵光 1",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero2-card4-v2",
+          "tag": "灵光 2",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero2-card4-v3",
+          "tag": "灵光 3",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero2-card4-v4",
+          "tag": "灵光 4",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 9 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero2-card4-v5",
+          "tag": "灵光 5",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 10 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card5",
+      "name": "远灯 · 晨光",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 5,
+      "forms": [
+        {
+          "id": "hero2-card5",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card6",
+      "name": "远灯 · 微风",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 6,
+      "forms": [
+        {
+          "id": "hero2-card6",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero2-card7",
+      "name": "远灯 · 晚霞",
+      "who": "hero2",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 7,
+      "forms": [
+        {
+          "id": "hero2-card7",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card0",
+      "name": "石桥 · 出发",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 0,
+      "forms": [
+        {
+          "id": "hero3-card0",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 1 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card1",
+      "name": "石桥 · 启程",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 1,
+      "forms": [
+        {
+          "id": "hero3-card1",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 2 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card2",
+      "name": "石桥 · 停靠",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 2,
+      "forms": [
+        {
+          "id": "hero3-card2",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 3 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card3",
+      "name": "石桥 · 归来",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 3,
+      "forms": [
+        {
+          "id": "hero3-card3",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 4 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card4",
+      "name": "石桥 · 领航",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 4,
+      "forms": [
+        {
+          "id": "hero3-card4",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 5 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero3-card4-v1",
+          "tag": "灵光 1",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero3-card4-v2",
+          "tag": "灵光 2",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero3-card4-v3",
+          "tag": "灵光 3",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero3-card4-v4",
+          "tag": "灵光 4",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 9 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero3-card4-v5",
+          "tag": "灵光 5",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 10 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card5",
+      "name": "石桥 · 晨光",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 5,
+      "forms": [
+        {
+          "id": "hero3-card5",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card6",
+      "name": "石桥 · 微风",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 6,
+      "forms": [
+        {
+          "id": "hero3-card6",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero3-card7",
+      "name": "石桥 · 晚霞",
+      "who": "hero3",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 7,
+      "forms": [
+        {
+          "id": "hero3-card7",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card0",
+      "name": "晴空 · 出发",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 0,
+      "forms": [
+        {
+          "id": "hero4-card0",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 1 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card1",
+      "name": "晴空 · 启程",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 1,
+      "forms": [
+        {
+          "id": "hero4-card1",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 2 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card2",
+      "name": "晴空 · 停靠",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 2,
+      "forms": [
+        {
+          "id": "hero4-card2",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 3 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card3",
+      "name": "晴空 · 归来",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 3,
+      "forms": [
+        {
+          "id": "hero4-card3",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 4 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card4",
+      "name": "晴空 · 领航",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 4,
+      "forms": [
+        {
+          "id": "hero4-card4",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 5 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero4-card4-v1",
+          "tag": "灵光 1",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero4-card4-v2",
+          "tag": "灵光 2",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero4-card4-v3",
+          "tag": "灵光 3",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero4-card4-v4",
+          "tag": "灵光 4",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 9 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        },
+        {
+          "id": "hero4-card4-v5",
+          "tag": "灵光 5",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 10 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card5",
+      "name": "晴空 · 晨光",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 5,
+      "forms": [
+        {
+          "id": "hero4-card5",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 6 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card6",
+      "name": "晴空 · 微风",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 6,
+      "forms": [
+        {
+          "id": "hero4-card6",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 1,
+          "tags": [],
+          "desc": "获得 7 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    },
+    {
+      "id": "hero4-card7",
+      "name": "晴空 · 晚霞",
+      "who": "hero4",
+      "source": "示例",
+      "rare": "普通",
+      "jobs": [],
+      "pos": 7,
+      "forms": [
+        {
+          "id": "hero4-card7",
+          "tag": "原卡",
+          "type": "技能",
+          "cost": 2,
+          "tags": [],
+          "desc": "获得 8 点护盾",
+          "img": "",
+          "r": 0,
+          "allow": true,
+          "child": []
+        }
+      ]
+    }
+  ],
+  "sparks": [
+    {
+      "id": "bonus",
+      "g": "wind",
+      "txt": "抽取一张示例牌",
+      "mode": "常规",
+      "cost": 0,
+      "job": []
+    },
+    {
+      "id": "save",
+      "g": "sun",
+      "txt": "费用减少 1",
+      "mode": "常规",
+      "cost": -1,
+      "job": []
+    },
+    {
+      "id": "basic",
+      "g": "none",
+      "txt": "额外获得 1 点护盾",
+      "mode": "普通",
+      "cost": 0,
+      "job": [
+        "demo"
+      ]
+    }
+  ],
+  "rules": [
+    [
+      "bonus",
+      "save",
+      "basic"
+    ]
+  ],
+  "godnames": {
+    "wind": "风",
+    "sun": "晴天"
+  },
+  "baseClass": {
+    "demo": "示例职业"
+  }
+}
